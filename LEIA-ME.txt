@@ -1,0 +1,16 @@
+ENFERRUN — SITE DEMONSTRATIVO
+
+Como visualizar:
+1. Extraia o arquivo ZIP para uma pasta.
+2. Abra a pasta EnferRun-site.
+3. Dê dois cliques em index.html ou abra-o no navegador.
+
+Arquivos:
+- index.html: estrutura e conteúdo do site.
+- style.css: identidade visual, layout e responsividade.
+- script.js: menu mobile, navegação ativa, animações e aviso demonstrativo do botão.
+- assets/: imagens fornecidas para o projeto.
+
+Observação:
+A EnferRun é uma empresa fictícia criada para fins acadêmicos.
+O botão de contato é apenas demonstrativo e não abre WhatsApp, Instagram ou outro serviço.
